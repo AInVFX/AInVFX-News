@@ -13,6 +13,34 @@
 ---
 
 ## 📅 Episode Archive
+ 
+### 🤿 Paint fluid simulations in ComfyUI: free LTX 2.5 IC-LoRA for smoke & fire | AInVFX September 13
+ 
+[![Paint fluid simulations in ComfyUI: free LTX 2.5 IC-LoRA for smoke & fire](https://img.youtube.com/vi/Ho4tmJzEkIs/maxresdefault.jpg)](https://youtu.be/Ho4tmJzEkIs)
+ 
+> Paint a first and a last frame, get a fluid simulation. ainvfx-fluid is a free IC-LoRA for LTX 2.5 that turns flat painted blobs into smoke, steam or fire, with a 5-second element generated in about a minute on a laptop GPU. Model, ComfyUI workflow and painted example frames are free on Hugging Face.
+ 
+**📁 Model, Workflow & Assets:** [AInVFX/ainvfx-fluid on Hugging Face](https://huggingface.co/AInVFX/ainvfx-fluid)
+ 
+**🔗 Resources:**
+ 
+**The model:**
+- [ainvfx-fluid model card](https://huggingface.co/AInVFX/ainvfx-fluid) • [LoRA](https://huggingface.co/AInVFX/ainvfx-fluid/blob/main/ltx-2.5/ainvfx-fluid.safetensors) • [Example workflow](https://huggingface.co/AInVFX/ainvfx-fluid/blob/main/workflow/ainvfx-fluid_painted_smoke_plume.json)
+
+**LTX 2.5:**
+- [LTX-2.5 models (gated)](https://huggingface.co/Lightricks/LTX-2.5) • [ComfyUI-LTXVideo](https://github.com/Lightricks/ComfyUI-LTXVideo)
+- [LTX-2 repository & community license](https://github.com/Lightricks/LTX-2) • [LTX documentation](https://www.ltx.io/)
+
+**Training:**
+- [Musubi-tuner (ltx-2-dev branch — LTX-2)](https://github.com/AkaneTendo25/musubi-tuner) • [Musubi-tuner (main)](https://github.com/kohya-ss/musubi-tuner)
+- [Pexels License](https://www.pexels.com/license/) • [ComfyUI](https://github.com/comfyanonymous/ComfyUI) • [GIMP](https://www.gimp.org/)
+
+**Related Tutorials:**
+- [INNOCENCE — custom Z-Image & LTX-2.3 LoRAs](https://youtu.be/hq1jg6s91y0) • [Demystifying ComfyUI](https://youtu.be/VG0hix4DLM0)
+  
+📰 Read the full article: [Paint your fluid simulations: a free LTX 2.5 IC-LoRA for smoke and fire in ComfyUI](https://www.ainvfx.com/blog/paint-your-fluid-simulations-a-free-ltx-2-5-ic-lora-for-smoke-and-fire-in-comfyui/)
+ 
+---
 
 ### 🎬 INNOCENCE — From Chinese ink drawings to an AI short film: custom Z-Image & LTX-2.3 LoRAs | AInVFX April 6
 
