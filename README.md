@@ -14,6 +14,37 @@
 
 ## 📅 Episode Archive
  
+### 🤿 Paint one frame, get the whole shot: Paint a plate, open-source VFX in ComfyUI | AInVFX November 28
+ 
+[![Paint one frame, get the whole shot: Paint a plate, open-source VFX in ComfyUI](https://img.youtube.com/vi/6uVHvw6gsC8/maxresdefault.jpg)](https://youtu.be/6uVHvw6gsC8)
+ 
+> Paint on the first frame to erase, add or relight, and the edit carries through the shot. This one-hour deep dive covers Paint a plate 1.12, our free, open-source app for VFX in ComfyUI: the install, a fluid shot painted on a blank plate, a paint on an EXR sequence, tracking and the matte, the export for compositing, colour with OCIO, Runpod, layered edits, Upscale and relighting. Its first part runs on a laptop with a 16 GB GPU.
+ 
+**📁 Code, models & test plates:** [AInVFX/ainvfx-paintaplate on GitHub](https://github.com/AInVFX/ainvfx-paintaplate)
+ 
+**🔗 Resources:**
+ 
+**Paint a plate:**
+- [GitHub (Apache 2.0)](https://github.com/AInVFX/ainvfx-paintaplate) • [Comfy Registry](https://registry.comfy.org/nodes/ainvfx-paintaplate) • [Release 1.12.0](https://github.com/AInVFX/ainvfx-paintaplate/releases/tag/v1.12.0)
+- [Test plates (CC BY 4.0)](https://huggingface.co/datasets/AInVFX/ainvfx-paintaplate) • [The 4-minute showcase](https://youtu.be/EsL3O7WvBr4) • [The 2-minute contest demo](https://youtu.be/Kt9O3Aw46-g)
+
+**Models:**
+- [LTX 2.5 (Lightricks, gated)](https://huggingface.co/Lightricks/LTX-2.5) • [ComfyUI-LTXVideo](https://github.com/Lightricks/ComfyUI-LTXVideo) • [FLUX 3 Image Klein (Black Forest Labs, gated)](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy)
+- [SAM 3.1 (Meta)](https://huggingface.co/Comfy-Org/sam3.1) • [SeedVR2 7B (ByteDance)](https://huggingface.co/Comfy-Org/SeedVR2) • [ainvfx-fluid](https://huggingface.co/AInVFX/ainvfx-fluid) and [its open training set](https://huggingface.co/datasets/AInVFX/ainvfx-fluid)
+
+**Tools:**
+- [ComfyUI](https://github.com/Comfy-Org/ComfyUI) • [OpenColorIO](https://opencolorio.org) • [OpenRV](https://github.com/AcademySoftwareFoundation/OpenRV)
+
+**Footage:**
+- [Tears of Steel](https://mango.blender.org), (CC) Blender Foundation, CC BY 3.0
+
+**Related Tutorials:**
+- [Paint fluid simulations in ComfyUI: free LTX 2.5 IC-LoRA](https://youtu.be/Ho4tmJzEkIs) • [Demystifying ComfyUI](https://youtu.be/VG0hix4DLM0)
+  
+📰 Read the full article: [AI for VFX in ComfyUI: Paint a plate 1.12 and its one-hour deep dive](https://www.ainvfx.com/blog/ai-for-vfx-in-comfyui-paint-a-plate-1-12-and-its-one-hour-deep-dive/)
+ 
+---
+
 ### 🤿 Paint fluid simulations in ComfyUI: free LTX 2.5 IC-LoRA for smoke & fire | AInVFX September 13
  
 [![Paint fluid simulations in ComfyUI: free LTX 2.5 IC-LoRA for smoke & fire](https://img.youtube.com/vi/Ho4tmJzEkIs/maxresdefault.jpg)](https://youtu.be/Ho4tmJzEkIs)
